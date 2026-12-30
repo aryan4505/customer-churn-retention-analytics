@@ -1,0 +1,4 @@
+contract_type,customers,churned_customers,monthly_revenue,monthly_revenue_at_risk,churn_rate_pct
+Month-to-month,1378,618,107887.28,49696.52,44.85
+One year,560,102,41069.1,7531.58,18.21
+Two year,562,108,41479.68,8332.26,19.22

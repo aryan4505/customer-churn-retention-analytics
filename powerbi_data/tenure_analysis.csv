@@ -1,0 +1,6 @@
+tenure_band,customers,churned_customers,monthly_revenue,monthly_revenue_at_risk,churn_rate_pct
+0-6 months,191,93,14792.31,7227.23,48.69
+7-12 months,246,122,18909.75,9626.41,49.59
+13-24 months,410,134,31144.12,10531.93,32.68
+25-48 months,827,233,61925.77,18039.37,28.17
+49-72 months,826,246,63664.11,20135.42,29.78

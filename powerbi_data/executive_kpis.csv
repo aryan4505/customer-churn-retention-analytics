@@ -1,0 +1,2 @@
+total_customers,churned_customers,churn_rate_pct,retention_rate_pct,monthly_recurring_revenue,monthly_revenue_at_risk
+2500,828,33.12,66.88,190436.06,65560.36

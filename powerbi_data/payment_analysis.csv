@@ -1,0 +1,5 @@
+payment_method,customers,churned_customers,monthly_revenue,monthly_revenue_at_risk,churn_rate_pct
+Bank transfer,631,183,48309.68,14512.63,29.0
+Credit card,606,189,46180.1,15554.62,31.19
+Electronic check,612,242,46343.54,18434.88,39.54
+Mailed check,651,214,49602.74,17058.23,32.87
